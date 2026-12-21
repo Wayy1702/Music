@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "songs": [
+    {
+      "title": "Stadium Breakbeat",
+      "category": "DJ",
+      "url": "https://github.com/Wayy1702/Music/releases/download/music-v1/MIXTAPE.SPECIAL.EDITION.STADIUM.BREAKBEAT.mp3"
+    },
+    {
+      "title": "Hit Spotify",
+      "category": "SLOW",
+      "url": "https://github.com/Wayy1702/Music/releases/download/music-v1/Top.Hits.Spotify.Indonesia.2026.mp3"
+    }
+  ],
+  "themes": [
+    { "id": "SAKURA", "priceCoins": 0 },
+    { "id": "NEON", "priceCoins": 700 },
+    { "id": "CYBERPUNK", "priceCoins": 1400 },
+    { "id": "DARK", "priceCoins": 1000 },
+    { "id": "OCEAN", "priceCoins": 1800 },
+    { "id": "SUNSET", "priceCoins": 1600 },
+    { "id": "AURORA", "priceCoins": 2400 },
+    { "id": "LAVA", "priceCoins": 3000 },
+    { "id": "CANDY", "priceCoins": 2200 },
+    { "id": "ARCTIC", "priceCoins": 3200 },
+    { "id": "CHERRY", "priceCoins": 3400 },
+    { "id": "VOLCANIC", "priceCoins": 4000 },
+    { "id": "GALAXY", "priceCoins": 4500 },
+    { "id": "ROYAL", "priceCoins": 6000 }
+  ],
+  "skins": [
+    { "id": "skin_0", "priceCoins": 0 },
+    { "id": "skin_1", "priceCoins": 300 },
+    { "id": "skin_2", "priceCoins": 500 },
+    { "id": "skin_3", "priceCoins": 800 },
+    { "id": "skin_4", "priceCoins": 1000 },
+    { "id": "skin_5", "priceCoins": 1200 },
+    { "id": "skin_6", "priceCoins": 1500 },
+    { "id": "skin_7", "priceCoins": 2500 },
+    { "id": "skin_8", "priceCoins": 1800 },
+    { "id": "skin_9", "priceCoins": 2200 },
+    { "id": "skin_10", "priceCoins": 1800 },
+    { "id": "skin_11", "priceCoins": 2200 },
+    { "id": "skin_12", "priceCoins": 2800 },
+    { "id": "skin_13", "priceCoins": 3200 },
+    { "id": "skin_14", "priceCoins": 4000 }
+  ]
+}
